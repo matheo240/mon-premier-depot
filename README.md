@@ -1,1 +1,3 @@
-#projet Github NSI
+# projet Github NSI
+
+Projet d'apprentissage github
